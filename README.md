@@ -12,7 +12,7 @@
 <img align='right' src='https://raw.githubusercontent.com/MarcosEllys/MarcosEllys/master/assets/bb8.gif' width='150'>
 
 
-- 🔭 Software Enginner at [Totvs](https://www.totvs.com/).
+- 🔭 Software Enginner.
 - :mortar_board: Graduated in **Analysis and Systems Development** by [UNIVIS](https://www.univs.edu.br/).
 - :mortar_board: Postgraduate in **Software engineering** by [PUC Minas](https://www.pucminas.br/).
 - :briefcase: Full stack developer working with [Angular](https://angular.io/) and [Spring Boot](https://spring.io/).
